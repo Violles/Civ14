@@ -47,9 +47,9 @@ namespace Content.IntegrationTests.Tests
         {
         };
 
+        // Nomads is PoolManager.TestMap, so it is loaded by every test and excluded here.
         private static readonly string[] GameMaps =
         {
-            "Nomads",
             "Camp"
         };
 
