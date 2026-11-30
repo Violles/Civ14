@@ -1,0 +1,263 @@
+# Spell tomes. Reading one (use in hand) teaches its spell permanently and leaves the tome blank.
+# Tomes are crafted from the construction menu in the medieval age (not in TDM).
+
+- type: entity
+  id: MedievalBaseTome
+  parent: BaseItem
+  abstract: true
+  components:
+  - type: Item
+    size: Small
+  - type: Spellbook
+    learnPermanently: true
+    learnTime: 20
+  - type: Tag
+    tags:
+    - Spellbook
+    - Book
+
+- type: entity
+  id: MedievalTomeFirebolt
+  parent: MedievalBaseTome
+  name: tome of the flame
+  description: Scorched pages describing how to call fire to your palm.
+  components:
+  - type: Sprite
+    sprite: Civ14/Objects/library.rsi
+    state: holybook_Sun
+  - type: Spellbook
+    spellActions:
+      MedievalActionFirebolt: -1
+  - type: Construction
+    graph: MedievalTomeFirebolt
+    node: end
+    agemin: 2
+    agemax: 8
+
+- type: entity
+  id: MedievalTomeMend
+  parent: MedievalBaseTome
+  name: tome of mending
+  description: A healer's treatise on knitting flesh with will alone.
+  components:
+  - type: Sprite
+    sprite: Civ14/Objects/library.rsi
+    state: holybook_Cross
+  - type: Spellbook
+    spellActions:
+      MedievalActionMend: -1
+  - type: Construction
+    graph: MedievalTomeMend
+    node: end
+    agemin: 2
+    agemax: 8
+
+- type: entity
+  id: MedievalTomeWisp
+  parent: MedievalBaseTome
+  name: tome of the wisp
+  description: A beginner's primer. Every apprentice starts by making light.
+  components:
+  - type: Sprite
+    sprite: Civ14/Objects/library.rsi
+    state: holybook_Star
+  - type: Spellbook
+    learnTime: 10
+    spellActions:
+      MedievalActionWisp: -1
+  - type: Construction
+    graph: MedievalTomeWisp
+    node: end
+    agemin: 2
+    agemax: 8
+
+- type: entity
+  id: MedievalTomeBlink
+  parent: MedievalBaseTome
+  name: tome of the aether step
+  description: Its pages seem to shift when you are not looking at them.
+  components:
+  - type: Sprite
+    sprite: Civ14/Objects/library.rsi
+    state: holybook_Moon
+  - type: Spellbook
+    spellActions:
+      MedievalActionBlink: -1
+  - type: Construction
+    graph: MedievalTomeBlink
+    node: end
+    agemin: 2
+    agemax: 8
+
+- type: entity
+  id: MedievalTomeWard
+  parent: MedievalBaseTome
+  name: tome of warding
+  description: Diagrams of circles and walls drawn in silver ink.
+  components:
+  - type: Sprite
+    sprite: Civ14/Objects/library.rsi
+    state: holybook_Scales
+  - type: Spellbook
+    spellActions:
+      MedievalActionWard: -1
+  - type: Construction
+    graph: MedievalTomeWard
+    node: end
+    agemin: 2
+    agemax: 8
+
+# --- Crafting recipes ---
+
+- type: construction
+  name: tome of the wisp
+  id: MedievalTomeWisp
+  graph: MedievalTomeWisp
+  startNode: start
+  targetNode: end
+  category: construction-category-magic
+  description: Teaches Wisp of Light. The cheapest tome; a good first spell.
+  icon: { sprite: Civ14/Objects/library.rsi, state: holybook_Star }
+  objectType: Item
+  agemin: 2
+  agemax: 8
+
+- type: construction
+  name: tome of the flame
+  id: MedievalTomeFirebolt
+  graph: MedievalTomeFirebolt
+  startNode: start
+  targetNode: end
+  category: construction-category-magic
+  description: Teaches Firebolt.
+  icon: { sprite: Civ14/Objects/library.rsi, state: holybook_Sun }
+  objectType: Item
+  agemin: 2
+  agemax: 8
+
+- type: construction
+  name: tome of mending
+  id: MedievalTomeMend
+  graph: MedievalTomeMend
+  startNode: start
+  targetNode: end
+  category: construction-category-magic
+  description: Teaches Mend.
+  icon: { sprite: Civ14/Objects/library.rsi, state: holybook_Cross }
+  objectType: Item
+  agemin: 2
+  agemax: 8
+
+- type: construction
+  name: tome of the aether step
+  id: MedievalTomeBlink
+  graph: MedievalTomeBlink
+  startNode: start
+  targetNode: end
+  category: construction-category-magic
+  description: Teaches Blink.
+  icon: { sprite: Civ14/Objects/library.rsi, state: holybook_Moon }
+  objectType: Item
+  agemin: 2
+  agemax: 8
+
+- type: construction
+  name: tome of warding
+  id: MedievalTomeWard
+  graph: MedievalTomeWard
+  startNode: start
+  targetNode: end
+  category: construction-category-magic
+  description: Teaches Ward.
+  icon: { sprite: Civ14/Objects/library.rsi, state: holybook_Scales }
+  objectType: Item
+  agemin: 2
+  agemax: 8
+
+- type: constructionGraph
+  id: MedievalTomeWisp
+  start: start
+  graph:
+  - node: start
+    edges:
+    - to: end
+      steps:
+      - material: Leather
+        amount: 3
+        doAfter: 5
+      - material: Cloth
+        amount: 5
+        doAfter: 10
+  - node: end
+    entity: MedievalTomeWisp
+
+- type: constructionGraph
+  id: MedievalTomeFirebolt
+  start: start
+  graph:
+  - node: start
+    edges:
+    - to: end
+      steps:
+      - material: Leather
+        amount: 5
+        doAfter: 5
+      - material: Gold
+        amount: 2
+        doAfter: 15
+  - node: end
+    entity: MedievalTomeFirebolt
+
+- type: constructionGraph
+  id: MedievalTomeMend
+  start: start
+  graph:
+  - node: start
+    edges:
+    - to: end
+      steps:
+      - material: Leather
+        amount: 5
+        doAfter: 5
+      - material: Silver
+        amount: 2
+        doAfter: 15
+  - node: end
+    entity: MedievalTomeMend
+
+- type: constructionGraph
+  id: MedievalTomeBlink
+  start: start
+  graph:
+  - node: start
+    edges:
+    - to: end
+      steps:
+      - material: Leather
+        amount: 5
+        doAfter: 5
+      - material: Silver
+        amount: 3
+        doAfter: 15
+  - node: end
+    entity: MedievalTomeBlink
+
+- type: constructionGraph
+  id: MedievalTomeWard
+  start: start
+  graph:
+  - node: start
+    edges:
+    - to: end
+      steps:
+      - material: Leather
+        amount: 5
+        doAfter: 5
+      - material: Stone
+        amount: 10
+        doAfter: 5
+      - material: Gold
+        amount: 1
+        doAfter: 10
+  - node: end
+    entity: MedievalTomeWard

@@ -1,4 +1,5 @@
 #nullable enable
+using Content.Shared._Medieval;
 using Content.Shared.CCVar;
 using Robust.Shared;
 using Robust.Shared.Configuration;
@@ -39,6 +40,8 @@ public static partial class PoolManager
         (CVars.NetBufferSize.Name, "0"),
         (CCVars.InteractionRateLimitCount.Name, "9999999"),
         (CCVars.InteractionRateLimitPeriod.Name, "0.1"),
+        // Medieval: tests craft stock SS14 recipes that sit outside the medieval age.
+        (MedievalCVars.EnforceAgeServerSide.Name, "false"),
     };
 
     public static async Task SetupCVars(RobustIntegrationTest.IntegrationInstance instance, PoolSettings settings)

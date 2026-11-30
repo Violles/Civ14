@@ -1,0 +1,30 @@
+# Mana bar shown in the HUD alert column. Severity 0..10 = 0%..100%.
+- type: alert
+  id: Mana
+  icons:
+    - sprite: /Textures/_Medieval/Interface/Alerts/mana.rsi
+      state: mana0
+    - sprite: /Textures/_Medieval/Interface/Alerts/mana.rsi
+      state: mana1
+    - sprite: /Textures/_Medieval/Interface/Alerts/mana.rsi
+      state: mana2
+    - sprite: /Textures/_Medieval/Interface/Alerts/mana.rsi
+      state: mana3
+    - sprite: /Textures/_Medieval/Interface/Alerts/mana.rsi
+      state: mana4
+    - sprite: /Textures/_Medieval/Interface/Alerts/mana.rsi
+      state: mana5
+    - sprite: /Textures/_Medieval/Interface/Alerts/mana.rsi
+      state: mana6
+    - sprite: /Textures/_Medieval/Interface/Alerts/mana.rsi
+      state: mana7
+    - sprite: /Textures/_Medieval/Interface/Alerts/mana.rsi
+      state: mana8
+    - sprite: /Textures/_Medieval/Interface/Alerts/mana.rsi
+      state: mana9
+    - sprite: /Textures/_Medieval/Interface/Alerts/mana.rsi
+      state: mana10
+  name: medieval-alerts-mana-name
+  description: medieval-alerts-mana-desc
+  minSeverity: 0
+  maxSeverity: 10

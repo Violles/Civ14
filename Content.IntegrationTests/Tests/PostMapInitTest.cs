@@ -49,7 +49,8 @@ namespace Content.IntegrationTests.Tests
 
         private static readonly string[] GameMaps =
         {
-            "Nomads"
+            "Nomads",
+            "Camp"
         };
 
         /// <summary>

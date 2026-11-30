@@ -1,10 +1,5 @@
 - type: gameMapPool
   id: DefaultMapPool
   maps:
-    - Camp
-    - CampWW2
     - Nomads
-    - Opushka
-    - Hotel
-    - Valley
-    - Gulag14
+    - Camp

@@ -18,9 +18,9 @@ max_connections = 256
 enabled = true
 
 [game]
-hostname = "Civilization 14 (UN)"
+hostname = "Civ14: Medieval & Magic"
 lobbyenabled = true
-desc = "An unofficial Civilization 14 server"
+desc = "Medieval Civ14 with magic: craft tomes, learn spells, build kingdoms."
 maxplayers = 256
 lobbyduration = 60
 disallowlatejoins = false
@@ -33,14 +33,14 @@ login_host_user = ""
 [hub]
 # Set to true to show this server on the public server list
 # Before enabling this, read: https://docs.spacestation14.io/hosts/hub-rules
-advertise = true
+advertise = false
 # Comma-separated list of tags, useful for categorizing your server.
 # See https://docs.spacestation14.io/hosts/hub-rules for more details on this when it becomes relevant.
 tags = "region:eu_w,rp:med"
 # URL of your server. Fill this in if you have a domain name,
 # want to use HTTPS (with a reverse proxy), or other advanced scenarios.
 # Must be in the form of an ss14:// or ss14s:// URI pointing to the status API.
-server_url = "ss14://civ13.com:1212"
+server_url = ""
 # Comma-separated list of URLs of hub servers to advertise to.
 hub_urls = "https://hub.spacestation14.com/"
 
@@ -68,10 +68,19 @@ pg_username = ""
 pg_password = ""
 
 [infolinks]
-discord = "https://discord.gg/hBEtg4x"
-website = "https://civ13.com"
-github = "https://github.com/Civ13/Civ14"
+# Fill these in with your own community links.
+discord = ""
+website = ""
+github = ""
 wiki = "https://civ13.github.io/Civ14"
 
 [server]
 lobby_right_panel_width = 500
+
+[medieval]
+# Rounds start in age 2 (research 200) and can never go past it (cap 299).
+# Set research_cap = 800 to bring back the full stock Civ14 progression.
+research_start = 200
+research_cap = 299
+# Refuse out-of-age recipes on the server, not just in the client menu.
+enforce_age = true

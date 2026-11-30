@@ -1,0 +1,162 @@
+# Medieval spells. Every spell costs mana (ManaCost) and is learned from a tome (see tomes.yml).
+# Stock SS14 spell events are reused where possible; HealSpellEvent is ours.
+
+- type: entity
+  id: MedievalActionFirebolt
+  name: Firebolt
+  description: Hurl a bolt of flame that bursts and sets its target alight. Costs 40 mana.
+  categories: [HideSpawnMenu]
+  components:
+  - type: Magic
+  - type: ManaCost
+    cost: 40
+  - type: WorldTargetAction
+    useDelay: 20
+    itemIconStyle: BigAction
+    checkCanAccess: false
+    raiseOnUser: true
+    range: 30
+    sound: !type:SoundPathSpecifier
+      path: /Audio/Magic/fireball.ogg
+    icon:
+      sprite: Objects/Magic/magicactions.rsi
+      state: fireball
+    event: !type:ProjectileSpellEvent
+      prototype: MedievalProjectileFirebolt
+      speech: medieval-speech-firebolt
+
+- type: entity
+  id: MedievalActionMend
+  name: Mend
+  description: Lay hands on a wounded creature and close its wounds. Costs 35 mana.
+  categories: [HideSpawnMenu]
+  components:
+  - type: Magic
+  - type: ManaCost
+    cost: 35
+  - type: EntityTargetAction
+    useDelay: 12
+    range: 1.5
+    itemIconStyle: BigAction
+    canTargetSelf: true
+    interactOnMiss: false
+    checkCanAccess: true
+    whitelist:
+      components:
+      - Damageable
+    sound: !type:SoundPathSpecifier
+      path: /Audio/Magic/staff_healing.ogg
+    icon:
+      sprite: Objects/Magic/magicactions.rsi
+      state: spell_default
+    event: !type:HealSpellEvent
+      speech: medieval-speech-mend
+      healing:
+        types:
+          Blunt: -15
+          Slash: -15
+          Piercing: -15
+          Heat: -10
+
+- type: entity
+  id: MedievalActionWisp
+  name: Wisp of Light
+  description: Conjure a floating light that lingers for three minutes. Costs 10 mana.
+  categories: [HideSpawnMenu]
+  components:
+  - type: Magic
+  - type: ManaCost
+    cost: 10
+  - type: InstantAction
+    useDelay: 30
+    itemIconStyle: BigAction
+    icon:
+      sprite: Objects/Weapons/Guns/Projectiles/magic.rsi
+      state: magicm_yellow
+    event: !type:InstantSpawnSpellEvent
+      prototype: MedievalMagicWisp
+      posData: !type:TargetCasterPos
+      preventCollideWithCaster: false
+      speech: medieval-speech-wisp
+
+- type: entity
+  id: MedievalActionBlink
+  name: Blink
+  description: Step through the aether to a nearby spot you can see. Costs 30 mana.
+  categories: [HideSpawnMenu]
+  components:
+  - type: ManaCost
+    cost: 30
+  - type: WorldTargetAction
+    useDelay: 25
+    range: 8
+    sound: !type:SoundPathSpecifier
+      path: /Audio/Magic/blink.ogg
+    itemIconStyle: BigAction
+    checkCanAccess: true
+    repeat: false
+    icon:
+      sprite: Objects/Magic/magicactions.rsi
+      state: blink
+    event: !type:TeleportSpellEvent
+
+- type: entity
+  id: MedievalActionWard
+  name: Ward
+  description: Raise a short-lived wall of force in front of you. Costs 40 mana.
+  categories: [HideSpawnMenu]
+  components:
+  - type: Magic
+  - type: ManaCost
+    cost: 40
+  - type: InstantAction
+    useDelay: 30
+    itemIconStyle: BigAction
+    sound: !type:SoundPathSpecifier
+      path: /Audio/Magic/forcewall.ogg
+    icon:
+      sprite: Objects/Magic/magicactions.rsi
+      state: shield
+    event: !type:InstantSpawnSpellEvent
+      prototype: WallForce
+      posData: !type:TargetInFront
+      speech: medieval-speech-ward
+
+# --- Spawned entities ---
+
+- type: entity
+  id: MedievalProjectileFirebolt
+  parent: ProjectileFireball
+  name: firebolt
+  description: A spitting ball of flame.
+  categories: [HideSpawnMenu]
+  components:
+  - type: Projectile
+    damage:
+      types:
+        Heat: 15
+  # Much weaker than the wizard's fireball: hurts and burns, does not level buildings.
+  - type: Explosive
+    explosionType: Default
+    maxIntensity: 6
+    intensitySlope: 3
+    totalIntensity: 20
+    maxTileBreak: 0
+
+- type: entity
+  id: MedievalMagicWisp
+  name: wisp of light
+  description: A small mote of warm light, humming quietly.
+  categories: [HideSpawnMenu]
+  components:
+  - type: Sprite
+    sprite: Objects/Weapons/Guns/Projectiles/magic.rsi
+    layers:
+    - state: magicm_yellow
+      shader: unshaded
+  - type: PointLight
+    color: "#FFE9A8"
+    radius: 6
+    energy: 2.5
+  - type: TimedDespawn
+    lifetime: 180

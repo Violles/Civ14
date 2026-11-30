@@ -2,6 +2,8 @@ using System.IO;
 using System.Linq;
 using System.Threading.Tasks;
 using Content.Server.Construction.Components;
+using Content.Shared._Medieval;
+using Content.Shared.Civ14.CivResearch;
 using Content.Shared.ActionBlocker;
 using Content.Shared.Construction;
 using Content.Shared.Construction.Prototypes;
@@ -15,6 +17,7 @@ using Content.Shared.Interaction;
 using Content.Shared.Inventory;
 using Content.Shared.Storage;
 using Content.Shared.Whitelist;
+using Robust.Shared.Configuration;
 using Robust.Shared.Containers;
 using Robust.Shared.Map;
 using Robust.Shared.Player;
@@ -32,6 +35,8 @@ namespace Content.Server.Construction
         [Dependency] private readonly EntityLookupSystem _lookupSystem = default!;
         [Dependency] private readonly SharedTransformSystem _transformSystem = default!;
         [Dependency] private readonly EntityWhitelistSystem _whitelistSystem = default!;
+        [Dependency] private readonly CivResearchSystem _civResearch = default!;
+        [Dependency] private readonly IConfigurationManager _medievalCfg = default!;
 
         // --- WARNING! LEGACY CODE AHEAD! ---
         // This entire file contains the legacy code for initial construction.
@@ -310,6 +315,22 @@ namespace Content.Server.Construction
             return newEntity;
         }
 
+        /// <summary>
+        /// Medieval: server-side age check. Stock Civ14 only hides out-of-age recipes in the client menu,
+        /// so a modified client could still request them.
+        /// </summary>
+        private bool CheckRecipeAge(ConstructionPrototype recipe, EntityUid user)
+        {
+            if (!_medievalCfg.GetCVar(MedievalCVars.EnforceAgeServerSide))
+                return true;
+
+            if (_civResearch.IsRecipeAvailable(recipe, user))
+                return true;
+
+            _popup.PopupEntity(Loc.GetString("medieval-construction-wrong-age"), user, user);
+            return false;
+        }
+
         private async void HandleStartItemConstruction(TryStartItemConstructionMessage ev, EntitySessionEventArgs args)
         {
             if (args.SenderSession.AttachedEntity is {Valid: true} user)
@@ -338,6 +359,9 @@ namespace Content.Server.Construction
                 _popup.PopupEntity(Loc.GetString("construction-system-cannot-start"), user, user);
                 return false;
             }
+
+            if (!CheckRecipeAge(constructionPrototype, user))
+                return false;
 
             var startNode = constructionGraph.Nodes[constructionPrototype.StartNode];
             var targetNode = constructionGraph.Nodes[constructionPrototype.TargetNode];
@@ -421,6 +445,12 @@ namespace Content.Server.Construction
             if (_whitelistSystem.IsWhitelistFail(constructionPrototype.EntityWhitelist, user))
             {
                 _popup.PopupEntity(Loc.GetString("construction-system-cannot-start"), user, user);
+                return;
+            }
+
+            if (!CheckRecipeAge(constructionPrototype, user))
+            {
+                RaiseNetworkEvent(new AckStructureConstructionMessage(ev.Ack));
                 return;
             }
 
