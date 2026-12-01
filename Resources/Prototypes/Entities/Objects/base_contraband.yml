@@ -140,4 +140,3 @@
 - type: entity
   id: BaseGrandTheftContraband
   abstract: true
-  components:

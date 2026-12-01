@@ -135,10 +135,13 @@ public abstract partial class InteractionTest
 - type: entity
   id: InteractionTestMob
   components:
-  - type: Body
-    prototype: Aghost
   - type: DoAfter
   - type: Hands
+  # Shitmed only adds body-part hands once the parts are enabled, which is fragile for a bare test mob.
+  # One plain hand, so it does not accidentally pick up deconstruction products.
+  - type: HandsFill
+    hands:
+      hand_right: null
   - type: ComplexInteraction
   - type: MindContainer
   - type: Stripping
@@ -235,6 +238,10 @@ public abstract partial class InteractionTest
         {
             // I lost an hour of my life trying to track down how the hell interaction tests were breaking
             // so greatz to this. Just make your own body prototype!
+            // The default test mob gets its hand from HandsFill and has no body; subclasses may still use one.
+            if (!SEntMan.HasComponent<Content.Shared.Body.Components.BodyComponent>(SEntMan.GetEntity(Player)))
+                return;
+
             var bodySystem = SEntMan.System<BodySystem>();
             var hands = bodySystem.GetBodyChildrenOfType(SEntMan.GetEntity(Player), BodyPartType.Hand).ToArray();
 

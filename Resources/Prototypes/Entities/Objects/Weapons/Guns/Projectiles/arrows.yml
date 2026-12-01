@@ -73,6 +73,9 @@
     - type: Sprite
       sprite: Civ14/Objects/weapons.rsi
       state: arrow
+    # Civ14's arrow sprites have no coating overlay states.
+    - type: SolutionContainerVisuals
+      maxFillLevels: 0
     - type: Projectile
       damage:
         types:
@@ -86,6 +89,9 @@
     - type: Sprite
       sprite: Civ14/Objects/weapons.rsi
       state: arrow_iron
+    # Civ14's arrow sprites have no coating overlay states.
+    - type: SolutionContainerVisuals
+      maxFillLevels: 0
     - type: Projectile
       damage:
         types:

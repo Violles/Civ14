@@ -30,13 +30,13 @@ public sealed partial class StationAiCoreComponent : Component
     /// Prototype that represents the 'eye' of the AI
     /// </summary>
     [DataField(readOnly: true)]
-    public EntProtoId? RemoteEntityProto = "StationAiHolo";
+    public EntProtoId? RemoteEntityProto; // Civ14: the StationAiHolo prototypes were removed
 
     /// <summary>
     /// Prototype that represents the physical avatar of the AI
     /// </summary>
     [DataField(readOnly: true)]
-    public EntProtoId? PhysicalEntityProto = "StationAiHoloLocal";
+    public EntProtoId? PhysicalEntityProto; // Civ14: see above
 
     public const string Container = "station_ai_mind_slot";
 }

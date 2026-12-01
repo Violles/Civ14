@@ -32,6 +32,7 @@ public sealed class NukeOpsTest
     /// <summary>
     /// Check that a nuke ops game mode can start without issue. I.e., that the nuke station and such all get loaded.
     /// </summary>
+    [Ignore("Civ14 removed nuclear operatives")]
     [Test]
     public async Task TryStopNukeOpsFromConstantlyFailing()
     {

@@ -21,6 +21,7 @@ public sealed class TraitorRuleTest
     private const string TraitorGameRuleProtoId = "Traitor";
     private const string TraitorAntagRoleName = "Traitor";
 
+    [Ignore("Civ14 removed the Traitor game rule")]
     [Test]
     public async Task TestTraitorObjectives()
     {

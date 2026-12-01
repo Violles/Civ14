@@ -3,8 +3,9 @@
 [SetUpFixture]
 public sealed class PoolManagerTestEventHandler
 {
-    // This value is completely arbitrary.
-    private static TimeSpan MaximumTotalTestingTimeLimit => TimeSpan.FromMinutes(20);
+    // This value is completely arbitrary. Civ14 has far more prototypes than stock SS14, and a
+    // 4-core GitHub runner needs ~25 minutes for the whole suite, so 20 minutes cut runs short.
+    private static TimeSpan MaximumTotalTestingTimeLimit => TimeSpan.FromMinutes(40);
     private static TimeSpan HardStopTimeLimit => MaximumTotalTestingTimeLimit.Add(TimeSpan.FromMinutes(1));
 
     [OneTimeSetUp]

@@ -9,11 +9,10 @@
       layers:
         - state: mop
     - type: Appearance
+    # Civ14's mop sprite has no fill states.
     - type: SolutionContainerVisuals
-      maxFillLevels: 3
-      fillBaseName: fill-
-      inHandsFillBaseName: -fill-
-      inHandsMaxFillLevels: 2
+      maxFillLevels: 0
+      inHandsMaxFillLevels: 0
     - type: MeleeWeapon
       damage:
         types:

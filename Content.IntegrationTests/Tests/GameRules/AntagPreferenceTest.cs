@@ -16,6 +16,7 @@ namespace Content.IntegrationTests.Tests.GameRules;
 [TestFixture]
 public sealed class AntagPreferenceTest
 {
+    [Ignore("Civ14 removed the Traitor game rule")]
     [Test]
     public async Task TestLobbyPlayersValid()
     {

@@ -366,6 +366,7 @@
     - type: Tag
       tags:
         - Burnable
+        - Ore # keep the ore tag from OreBase so ore processors accept coal
     - type: Extractable
       grindableSolutionName: coal
     - type: SolutionContainerManager

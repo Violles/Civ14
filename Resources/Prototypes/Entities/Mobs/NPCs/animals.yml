@@ -997,6 +997,16 @@
     - type: Stripping
     - type: Sprite
       drawdepth: Mobs
+      layers:
+      - map: ["enum.DamageStateVisualLayers.Base"]
+        sprite: Mobs/Animals/monkey.rsi
+        state: monkey
+      # Cuffable toggles this layer on the client; without it every spawn logs an error.
+      - map: ["enum.HumanoidVisualLayers.Handcuffs"]
+        color: "#ffffff"
+        sprite: Objects/Misc/handcuffs.rsi
+        state: body-overlay-2
+        visible: false
     - type: Hands
     - type: ComplexInteraction
     - type: GenericVisualizer

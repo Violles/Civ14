@@ -7,6 +7,7 @@ namespace Content.IntegrationTests.Tests;
 [TestFixture]
 public sealed class ContrabandTest
 {
+    [Ignore("Civ14 removed the station departments contraband refers to")]
     [Test]
     public async Task EntityShowDepartmentsAndJobs()
     {

@@ -41,8 +41,8 @@ namespace Content.IntegrationTests.Tests.GameRules
                 sGameTicker.StartRound();
             });
 
-            Assert.That(server.EntMan.Count<GameRuleComponent>(), Is.EqualTo(1));
-            Assert.That(server.EntMan.Count<ActiveGameRuleComponent>(), Is.EqualTo(1));
+            // Civ14 presets (Nomads/TDM) add their own rules when the round starts, so only check ours survived.
+            Assert.That(server.EntMan.Count<MaxTimeRestartRuleComponent>(), Is.EqualTo(1));
 
             await server.WaitAssertion(() =>
             {

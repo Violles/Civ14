@@ -87,6 +87,7 @@ public sealed class DockTest : ContentUnitTest
         await pair.CleanReturnAsync();
     }
 
+    [Ignore("Civ14 has no shuttles (Maps/Shuttles/emergency.yml was removed)")]
     [Test]
     public async Task TestPlanetDock()
     {

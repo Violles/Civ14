@@ -28,7 +28,8 @@
         path: "/Audio/Items/Medical/ointment_begin.ogg"
       healingEndSound:
         path: "/Audio/Items/Medical/ointment_end.ogg"
-    - type: StaticPrice
+    # Stacked items are priced per unit.
+    - type: StackPrice
       price: 20
     - type: Produce
       seedId: HealingHerbs
@@ -61,7 +62,8 @@
         path: "/Audio/Items/Medical/ointment_begin.ogg"
       healingEndSound:
         path: "/Audio/Items/Medical/ointment_end.ogg"
-    - type: StaticPrice
+    # Stacked items are priced per unit.
+    - type: StackPrice
       price: 20
     - type: Produce
       seedId: YarrowHerbs
@@ -93,7 +95,8 @@
         path: "/Audio/Items/Medical/ointment_begin.ogg"
       healingEndSound:
         path: "/Audio/Items/Medical/ointment_end.ogg"
-    - type: StaticPrice
+    # Stacked items are priced per unit.
+    - type: StackPrice
       price: 20
     - type: Produce
       seedId: ComfreyHerbs
@@ -125,7 +128,8 @@
         path: "/Audio/Items/Medical/ointment_begin.ogg"
       healingEndSound:
         path: "/Audio/Items/Medical/ointment_end.ogg"
-    - type: StaticPrice
+    # Stacked items are priced per unit.
+    - type: StackPrice
       price: 20
     - type: Produce
       seedId: MilkThistleHerbs
@@ -157,7 +161,8 @@
         path: "/Audio/Items/Medical/ointment_begin.ogg"
       healingEndSound:
         path: "/Audio/Items/Medical/ointment_end.ogg"
-    - type: StaticPrice
+    # Stacked items are priced per unit.
+    - type: StackPrice
       price: 20
     - type: Produce
       seedId: ElderflowerHerbs
