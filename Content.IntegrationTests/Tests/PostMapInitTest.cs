@@ -378,6 +378,15 @@ namespace Content.IntegrationTests.Tests
 
                     jobs.ExceptWith(spawnPoints);
 
+                    // Civ14 TDM: jobs spawn at their faction's spawn points rather than per-job ones.
+                    var factionSpawns = entManager.EntityQuery<SpawnPointComponent>()
+                        .Where(x => x.SpawnType == SpawnPointType.Faction && x.Faction != null)
+                        .Select(x => x.Faction!.Value.Id)
+                        .ToHashSet();
+                    jobs.RemoveWhere(j => protoManager.TryIndex(j, out var jobProto)
+                                          && !string.IsNullOrEmpty(jobProto.Faction)
+                                          && factionSpawns.Contains(jobProto.Faction));
+
                     Assert.That(jobs, Is.Empty, $"There is no spawnpoints for {string.Join(", ", jobs)} on {mapProto}.");
                 }
 

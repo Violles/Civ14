@@ -1,8 +1,9 @@
-# A one-node graph for entities that carry a Construction component but have no real
-# construction/deconstruction path. Keeps the component valid (tests path to its node)
-# without letting anything be built from or turned into them.
+# A graph for entities that carry a Construction component but have no real construction or
+# deconstruction path. "start" exists only because deconstruction looks for it; there is no edge
+# between the nodes, so nothing can be built from, or turned into, these entities.
 - type: constructionGraph
   id: MedievalStatic
-  start: end
+  start: start
   graph:
+  - node: start
   - node: end

@@ -24,7 +24,11 @@ public sealed partial class SunShadowCycleComponent : Component
     /// <summary>
     /// Time to have each direction applied. Will lerp from the current value to the next one.
     /// </summary>
-    [DataField, AutoNetworkedField]
+    /// <remarks>
+    /// Not a DataField: the serializer has no definition for 3-tuples, so saving any map that has this
+    /// component (Civ14's Nomads map does) threw. Nothing sets it from YAML.
+    /// </remarks>
+    [ViewVariables, AutoNetworkedField]
     public List<(float Ratio, Vector2 Direction, float Alpha)> Directions = new()
     {
         (0f, new Vector2(0f, 3f), 0f),

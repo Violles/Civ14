@@ -30,7 +30,7 @@ public sealed class JobTest
   mapPath: /Maps/civ/nomads_classic.yml
   minPlayers: 0
   stations:
-    Empty:
+    Nomads:
       stationProto: StandardStationArena
       components:
         - type: StationNameSetup

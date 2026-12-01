@@ -358,6 +358,10 @@ namespace Content.IntegrationTests.Tests
                 "LoadedChunk", // Worldgen chunk loading malding.
                 "BiomeSelection", // Whaddya know, requires config.
                 "ActivatableUI", // Requires enum key
+                // Civ14 removed the prototypes these default to (cloning settings, guardian action, traitor profile).
+                "RandomCloneSpawner",
+                "GuardianHost",
+                "AutoTraitor",
             };
 
             // TODO TESTS

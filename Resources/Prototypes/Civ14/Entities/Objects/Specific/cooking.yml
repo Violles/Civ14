@@ -54,9 +54,10 @@
       containers:
         beakerSlot: !type:ContainerSlot
         inputContainer: !type:Container
+        machine_board: !type:Container # created by the Machine component on spawn
+        machine_parts: !type:Container
     - type: Construction
       graph: KitchenMill
-      containers: [] # not a machine: no board/parts containers
       node: end
       agemin: 0
       agemax: 8
