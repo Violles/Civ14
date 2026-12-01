@@ -117,7 +117,9 @@ public sealed class PrototypeSaveTest
                         var compName = compFact.GetComponentName(compType);
                         compNames.Add(compName);
 
-                        if (compType == typeof(MetaDataComponent) || compType == typeof(TransformComponent) || compType == typeof(FixturesComponent))
+                        if (compType == typeof(MetaDataComponent) || compType == typeof(TransformComponent) || compType == typeof(FixturesComponent)
+                            // Stalker port: added at runtime to everything with MovementSpeedModifier.
+                            || compName == "StalkerMoveSpeed")
                             continue;
 
                         MappingDataNode compMapping;

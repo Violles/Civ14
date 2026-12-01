@@ -14,6 +14,7 @@ public sealed class ModularGrenadeTests : InteractionTest
     /// <summary>
     /// Test that a modular grenade can be fully crafted and detonated.
     /// </summary>
+    [Ignore("Civ14 removed modular grenades")]
     [Test]
     public async Task AssembleAndDetonateGrenade()
     {

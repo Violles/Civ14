@@ -7,6 +7,7 @@ namespace Content.IntegrationTests.Tests.EncryptionKeys;
 
 public sealed class RemoveEncryptionKeys : InteractionTest
 {
+    [Ignore("Civ14 removed EncryptionKeyCentCom")]
     [Test]
     public async Task HeadsetKeys()
     {
@@ -44,6 +45,7 @@ public sealed class RemoveEncryptionKeys : InteractionTest
         });
     }
 
+    [Ignore("Civ14 removed EncryptionKeyCentCom")]
     [Test]
     public async Task CommsServerKeys()
     {

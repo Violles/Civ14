@@ -20,7 +20,7 @@ public sealed partial class PickAccessibleOperator : HTNOperator
     public string TargetCoordinates = "TargetCoordinates";
 
     [DataField("targetKey")]
-    public string TargetKey = default!;
+    public string TargetKey = "Target"; // was default! (null), which broke prototype serialization
 
     /// supposed be be a toggle to check if the chosen tile is safe
     [DataField("isSafe")]

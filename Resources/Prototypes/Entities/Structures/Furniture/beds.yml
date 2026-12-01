@@ -92,9 +92,9 @@
     - type: Strap
       position: Stand
       rotation: 0
-    - type: Construction
-      graph: bed
-      node: dogbed
+    - type: Construction # Civ14 has no dog bed recipe
+      graph: MedievalStatic
+      node: end
     - type: Damageable
       damageModifierSet: Wood
     - type: Destructible

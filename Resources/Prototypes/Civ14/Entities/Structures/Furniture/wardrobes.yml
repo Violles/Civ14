@@ -58,6 +58,7 @@
         collection: WeakHit
     - type: InteractionOutline
     - type: Physics
+      bodyType: Static # anchored furniture must be static
     - type: Fixtures
       fixtures:
         fix1:

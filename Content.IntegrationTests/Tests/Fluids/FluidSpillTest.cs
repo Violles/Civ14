@@ -33,6 +33,7 @@ public sealed class FluidSpill
         return null;
     }
 
+    [Ignore("Civ14 walls are not air-blocking (planet atmosphere), so puddles spread past them")]
     [Test]
     public async Task SpillCorner()
     {

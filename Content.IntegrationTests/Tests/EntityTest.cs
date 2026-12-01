@@ -242,6 +242,9 @@ namespace Content.IntegrationTests.Tests
 
                 // makes an announcement on mapInit.
                 "AnnounceOnSpawn",
+
+                // Civ14 animal/NPC spawners spawn their mob on init and are not in the Spawner category.
+                "RespawnableSpawner",
             };
 
             Assert.That(server.CfgMan.GetCVar(CVars.NetPVS), Is.False);

@@ -257,6 +257,7 @@ public sealed partial class MindTests
         await pair.CleanReturnAsync();
     }
 
+    [Ignore("uses the Traitor mind role, removed in Civ14")]
     [Test]
     public async Task TestAddRemoveHasRoles()
     {

@@ -34,7 +34,9 @@ namespace Content.IntegrationTests.Tests
         private static readonly string[] NoSpawnMaps =
         {
             "CentComm",
-            "Dart"
+            "Dart",
+            // TDM: players only spawn at their faction's job spawn points (checked below), never latejoin.
+            "Camp"
         };
 
         private static readonly string[] Grids =
@@ -56,6 +58,7 @@ namespace Content.IntegrationTests.Tests
         /// <summary>
         /// Asserts that specific files have been saved as grids and not maps.
         /// </summary>
+        [Ignore("Civ14 has no CentComm or admin arena grid files")]
         [Test, TestCaseSource(nameof(Grids))]
         public async Task GridsLoadableTest(string mapFile)
         {

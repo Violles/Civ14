@@ -103,6 +103,7 @@ namespace Content.IntegrationTests.Tests
     sprite: error.rsi
 ";
 
+        [Ignore("Civ14 has no cargo to buy restocks from")]
         [Test]
         public async Task TestAllRestocksAreAvailableToBuy()
         {

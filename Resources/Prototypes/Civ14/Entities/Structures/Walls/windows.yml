@@ -49,6 +49,7 @@
       sprite: Civ14/Structures/windows.rsi
       state: drysod_window
     - type: Construction
+      graph: MedievalStatic
       agemin: 0
       agemax: 8
       node: end
@@ -67,6 +68,7 @@
       sprite: Civ14/Structures/windows.rsi
       state: straw_window
     - type: Construction
+      graph: MedievalStatic
       agemin: 0
       agemax: 8
       node: end
@@ -85,6 +87,7 @@
       sprite: Civ14/Structures/windows.rsi
       state: clay_windownew
     - type: Construction
+      graph: MedievalStatic
       agemin: 0
       agemax: 8
       node: end
@@ -103,6 +106,7 @@
       sprite: Civ14/Structures/windows.rsi
       state: log_window
     - type: Construction
+      graph: MedievalStatic
       agemin: 0
       agemax: 8
       node: end

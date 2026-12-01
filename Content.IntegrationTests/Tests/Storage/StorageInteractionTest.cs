@@ -16,6 +16,7 @@ public sealed class StorageInteractionTest : InteractionTest
     /// <summary>
     /// Check that players can interact with items in storage if the storage UI is open
     /// </summary>
+    [Ignore("relies on the stock PDA UI, which Civ14 does not use")]
     [Test]
     public async Task UiInteractTest()
     {

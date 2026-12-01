@@ -897,6 +897,7 @@
     - type: Construction
       graph: RoastPotato
       node: roastpotato
+      defaultTarget: null # already at the target node; cleared on spawn otherwise
 - type: entity
   name: tomato
   parent: [FoodProduceBase, ItemHeftyBase]

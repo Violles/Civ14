@@ -65,7 +65,7 @@
     - type: Item
       size: Small
     - type: Storage
-      maxItemSize: Normal
+      maxItemSize: Small # a Small item cannot hold Normal ones (storage arbitrage)
       grid:
         - 0,0,4,1
 

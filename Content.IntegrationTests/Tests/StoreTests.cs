@@ -32,6 +32,7 @@ public sealed class StoreTests
     - idcard
   - type: Pda
 ";
+    [Ignore("Civ14 removed the uplink discount categories")]
     [Test]
     public async Task StoreDiscountAndRefund()
     {

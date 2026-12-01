@@ -18,7 +18,7 @@ public sealed class ForceMapTest
 - type: gameMap
   id: {TestMapIneligibleName}
   mapName: {TestMapIneligibleName}
-  mapPath: /Maps/civ/nomads.yml
+  mapPath: /Maps/civ/nomads_classic.yml
   minPlayers: 20
   maxPlayers: 80
   stations:
@@ -31,7 +31,7 @@ public sealed class ForceMapTest
 - type: gameMap
   id: {TestMapEligibleName}
   mapName: {TestMapEligibleName}
-  mapPath: /Maps/civ/nomads.yml
+  mapPath: /Maps/civ/nomads_classic.yml
   minPlayers: 0
   stations:
     Empty:

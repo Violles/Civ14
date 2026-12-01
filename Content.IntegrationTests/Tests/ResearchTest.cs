@@ -46,6 +46,7 @@ public sealed class ResearchTest
         await pair.CleanReturnAsync();
     }
 
+    [Ignore("Civ14 removed the station lathes that print research recipes")]
     [Test]
     public async Task AllTechPrintableTest()
     {

@@ -17,6 +17,7 @@ public sealed class EvacShuttleTest
     /// <summary>
     /// Ensure that the emergency shuttle can be called, and that it will travel to centcomm
     /// </summary>
+    [Ignore("Civ14 has no evacuation shuttle or Saltern map")]
     [Test]
     public async Task EmergencyEvacTest()
     {

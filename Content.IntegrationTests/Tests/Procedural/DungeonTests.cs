@@ -9,6 +9,7 @@ namespace Content.IntegrationTests.Tests.Procedural;
 [TestOf(typeof(DungeonSystem))]
 public sealed class DungeonTests
 {
+    [Ignore("Civ14 removed the stock dungeon room prototypes")]
     [Test]
     public async Task TestDungeonRoomPackBounds()
     {

@@ -27,7 +27,7 @@ public sealed class JobTest
 - type: gameMap
   id: {_map}
   mapName: {_map}
-  mapPath: /Maps/civ/nomads.yml
+  mapPath: /Maps/civ/nomads_classic.yml
   minPlayers: 0
   stations:
     Empty:
