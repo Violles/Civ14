@@ -12,7 +12,6 @@
               amount: 3
               doAfter: 1
 
-
     - node: frame1
       entity: FirelockFrame
       actions:
@@ -159,7 +158,6 @@
           steps:
             - tool: Prying
               doAfter: 1
-
 
     - node: FirelockGlass
       entity: FirelockGlass

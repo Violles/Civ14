@@ -40,7 +40,6 @@
         reagent: Nutriment
         amount: 0.1
 
-
 - type: reagent
   id: Cornmeal
   name: reagent-name-cornmeal

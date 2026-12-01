@@ -398,14 +398,6 @@
       self: 5
 - type: entity
   parent: MaterialBarbwire
-  id: MaterialBarbwire5
-  suffix: 5
-  components:
-    - type: Stack
-      count: 5
-
-- type: entity
-  parent: MaterialBarbwire
   id: MaterialBarbwire1
   suffix: Single
   components:

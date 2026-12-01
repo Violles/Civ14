@@ -213,7 +213,6 @@
   order: 10
   lawString: law-commandments-10
 
-
 - type: siliconLawset
   id: CommandmentsLawset
   laws:
@@ -255,7 +254,6 @@
   order: 5
   lawString: law-paladin-5
 
-
 - type: siliconLawset
   id: PaladinLawset
   laws:
@@ -276,7 +274,6 @@
   id: Lall2
   order: 2
   lawString: law-lall-2
-
 
 - type: siliconLawset
   id: LiveLetLiveLaws
@@ -301,7 +298,6 @@
   order: 3
   lawString: law-efficiency-3
 
-
 - type: siliconLawset
   id: EfficiencyLawset
   laws:
@@ -325,7 +321,6 @@
   id: Robocop3
   order: 3
   lawString: law-robocop-3
-
 
 - type: siliconLawset
   id: RobocopLawset
@@ -453,7 +448,6 @@
   order: 3
   lawString: law-antimov-3
 
-
 - type: siliconLawset
   id: AntimovLawset
   laws:
@@ -487,7 +481,6 @@
   id: Nutimov5
   order: 5
   lawString: law-nutimov-5
-
 
 - type: siliconLawset
   id: NutimovLawset

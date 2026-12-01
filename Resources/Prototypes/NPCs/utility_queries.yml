@@ -218,7 +218,6 @@
 #    - !type:TargetAccessibleCon
 #      curve: !type:BoolCurve
 
-
 # Presets
 - type: utilityCurvePreset
   id: TargetDistance

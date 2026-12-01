@@ -61,7 +61,6 @@
         - ReagentId: Cellulose
           Quantity: 3
 
-
 - type: entity
   parent: SheetPaper
   id: SheetPaper1

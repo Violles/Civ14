@@ -113,7 +113,6 @@
               params:
                 volume: -4
 
-
 - type: entity
   id: AirAlarmAssembly
   name: air alarm assembly

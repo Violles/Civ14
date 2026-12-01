@@ -1177,7 +1177,6 @@
   - sprite: Objects/Consumable/Food/Baked/cake.rsi
     state: suppermatter-shard
 
-
 # Anomaly berries
 
 - type: foodSequenceElement

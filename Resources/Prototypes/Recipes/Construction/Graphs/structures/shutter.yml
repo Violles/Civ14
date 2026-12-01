@@ -12,7 +12,6 @@
               amount: 3
               doAfter: 1
 
-
     - node: frame1
       entity: ShuttersFrame
       edges:
@@ -136,7 +135,6 @@
           steps:
             - tool: Screwing
               doAfter: 1
-
 
     - node: ShuttersWindow
       entity: ShuttersWindowOpen

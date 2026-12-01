@@ -75,7 +75,6 @@
             - !type:DoActsBehavior
               acts: ["Destruction"]
 
-
     # Core functionality
     - type: PortableGenerator
       startSoundEmpty: { collection: GeneratorTugEmpty }

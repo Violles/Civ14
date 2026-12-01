@@ -75,7 +75,6 @@
         - tool: Cutting
           doAfter: 1
 
-
     - node: electronics
       edges:
       - to: substation

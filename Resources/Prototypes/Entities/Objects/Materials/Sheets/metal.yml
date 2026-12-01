@@ -31,7 +31,6 @@
       steel:
         canReact: false
 
-
 - type: entity
   parent: SheetMetalBase
   id: SheetSteel

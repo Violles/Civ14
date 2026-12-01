@@ -73,7 +73,6 @@
       useDelay: 1.0
       event: !type:ToggleJetpackEvent #Empty blue
 
-
 - type: entity
   id: JetpackBlue
   parent: BaseJetpack

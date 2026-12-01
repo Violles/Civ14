@@ -27,7 +27,6 @@
     InconstancyParticleUnknown: 0.1
     InvisibilityJumping: 0.1
 
-
 # Easy x0.5 point production
 
 - type: anomalyBehavior

@@ -14,7 +14,6 @@
   conditions:
     - !type:WallmountCondition # Departmental
 
-
 - type: construction
   id: ShelfBar
   name: bar shelf

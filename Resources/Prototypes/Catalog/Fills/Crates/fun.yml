@@ -211,7 +211,6 @@
       - id: DiceBag
         amount: 6
 
-
 - type: entity
   id: CrateFunSadTromboneImplants
   parent: CrateGenericSteel
@@ -377,4 +376,3 @@
       - id: BoxDarts
         amount: 1
         prob: 0.05
-

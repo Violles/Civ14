@@ -273,7 +273,6 @@
           type: Vox
         factor: -4
 
-
 - type: reagent
   id: Diethylamine
   name: reagent-name-diethylamine

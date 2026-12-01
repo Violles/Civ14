@@ -68,7 +68,6 @@
   - type: StaticPrice
     price: 80
 
-
 - type: entity
   parent: HolofanProjector
   id: HolofanProjectorEmpty

@@ -569,7 +569,6 @@
           types:
             Poison: 0.06
 
-
 - type: reagent
   id: Lead
   name: reagent-name-lead

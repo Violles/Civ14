@@ -238,7 +238,6 @@
       - SecureWindoor
       # This tag is used to nagivate the Airlock construction graph. It's needed because the construction graph is shared between Airlock, AirlockGlass, and HighSecDoor
 
-
 #Plasma Windoors
 - type: entity
   id: BasePlasmaWindoor
@@ -374,7 +373,6 @@
     tags:
       - SecurePlasmaWindoor
       # This tag is used to nagivate the Airlock construction graph. It's needed because the construction graph is shared between Airlock, AirlockGlass, and HighSecDoor
-
 
 #Uranium Windoors
 - type: entity

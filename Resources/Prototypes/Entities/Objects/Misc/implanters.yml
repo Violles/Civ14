@@ -255,7 +255,6 @@
     - type: Implanter
       implant: MacroBombImplant
 
-
 - type: entity
   id: DeathAcidifierImplanter
   suffix: death acidifier

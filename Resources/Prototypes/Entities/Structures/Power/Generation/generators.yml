@@ -221,7 +221,6 @@
       containers:
         board: !type:Container
 
-
 # RTG - no fuel requirement
 
 - type: entity

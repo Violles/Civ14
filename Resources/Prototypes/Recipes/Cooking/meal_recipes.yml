@@ -376,7 +376,6 @@
     FoodBreadBun: 1
     FoodMeatXeno: 1
 
-
 #Breads & Sandwiches
 
 - type: microwaveMealRecipe
@@ -1795,7 +1794,6 @@
   solids:
     FoodDonkpocketCarp: 1
 
-
 - type: microwaveMealRecipe
   id: RecipeHotChili
   name: hot chili recipe
@@ -2341,4 +2339,3 @@
     FoodBreadPlainSlice: 2
     FoodCheeseSlice: 1
     FoodButterSlice: 1
-

@@ -144,7 +144,6 @@
               acts: ["Destruction"]
             - !type:DumpCanisterBehavior # Filled canisters, contain 1871.71051 moles each
 
-
 - type: entity
   parent: GasCanister
   id: AirCanister

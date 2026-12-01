@@ -92,7 +92,6 @@
         - !type:HTNCompoundTask
           task: GunCombatCompound
 
-
 - type: htnCompound
   id: RangedCombatCompound
   branches:

@@ -63,7 +63,6 @@
         - 0.270782035 # nitrogen
       temperature: 293.15
 
-
 - type: entity
   id: ExtendedEmergencyOxygenTankFilled
   parent: ExtendedEmergencyOxygenTank
@@ -92,7 +91,6 @@
         - 0 # oxygen
         - 0.615413715 # nitrogen
       temperature: 293.15
-
 
 - type: entity
   id: DoubleEmergencyOxygenTankFilled

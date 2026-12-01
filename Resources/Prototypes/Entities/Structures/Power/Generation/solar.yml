@@ -282,7 +282,6 @@
       defaultTarget: solarpanel
     - type: RequireProjectileTarget
 
-
 - type: entity
   id: SolarTracker
   name: solar tracker

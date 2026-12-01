@@ -47,7 +47,6 @@
             - tool: Prying
               doAfter: 0.5
 
-
 - type: constructionGraph
   id: ParticleAcceleratorPowerBox
   start: start
@@ -96,7 +95,6 @@
           steps:
             - tool: Screwing
               doAfter: 0.5
-
 
 - type: constructionGraph
   id: ParticleAcceleratorFuelChamber

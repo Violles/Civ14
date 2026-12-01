@@ -93,7 +93,6 @@
   conditions:
     - !type:TileNotBlocked #bedroom
 
-
 - type: construction
   id: Bed
   name: bed

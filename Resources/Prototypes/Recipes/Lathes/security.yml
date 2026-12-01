@@ -306,7 +306,6 @@
   materials:
     Steel: 475
 
-
 - type: latheRecipe
   parent: BaseAmmoRecipe
   id: MagazineRiflePractice
@@ -351,7 +350,6 @@
   result: MagazineLightRiflePractice
   materials:
     Steel: 205
-
 
 - type: latheRecipe
   parent: BaseAmmoRecipe

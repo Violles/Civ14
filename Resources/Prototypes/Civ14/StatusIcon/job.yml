@@ -11,26 +11,6 @@
 - type: jobIcon
   locationPreference: Right
   parent: JobIcon
-  id: JobIconIMaj
-  priority: 2
-  icon:
-    sprite: /Textures/Interface/Misc/civ_hud_ranks.rsi
-    state: i_maj
-  jobName: job-name-i-maj
-
-- type: jobIcon
-  locationPreference: Right
-  parent: JobIcon
-  priority: 3
-  id: JobIconICpt
-  icon:
-    sprite: /Textures/Interface/Misc/civ_hud_ranks.rsi
-    state: i_cpt
-  jobName: job-name-i-cpt
-
-- type: jobIcon
-  locationPreference: Right
-  parent: JobIcon
   priority: 4
   id: JobIconOfficer
   icon:
@@ -41,60 +21,12 @@
 - type: jobIcon
   locationPreference: Right
   parent: JobIcon
-  priority: 4
-  id: JobIconILt
-  icon:
-    sprite: /Textures/Interface/Misc/civ_hud_ranks.rsi
-    state: i_lt
-  jobName: job-name-i-lt
-
-- type: jobIcon
-  locationPreference: Right
-  parent: JobIcon
-  priority: 5
-  id: JobIconISsgt
-  icon:
-    sprite: /Textures/Interface/Misc/civ_hud_ranks.rsi
-    state: i_ssgt
-  jobName: job-name-i-ssgt
-
-- type: jobIcon
-  locationPreference: Right
-  parent: JobIcon
   priority: 6
   id: JobIconISgt
   icon:
     sprite: /Textures/Interface/Misc/civ_hud_ranks.rsi
     state: i_sgt
   jobName: job-name-i-sgt
-- type: jobIcon
-  locationPreference: Right
-  parent: JobIcon
-  priority: 6
-  id: JobIconNco
-  icon:
-    sprite: /Textures/Interface/Misc/civ_hud_ranks.rsi
-    state: nco
-  jobName: job-name-nco
-- type: jobIcon
-  locationPreference: Right
-  parent: JobIcon
-  priority: 7
-  id: JobIconICpl
-  icon:
-    sprite: /Textures/Interface/Misc/civ_hud_ranks.rsi
-    state: i_cpl
-  jobName: job-name-i-cpl
-- type: jobIcon
-  locationPreference: Right
-  parent: JobIcon
-  priority: 8
-  id: JobIconDesignatedMarksman
-  icon:
-    sprite: /Textures/Interface/Misc/civ_hud_ranks.rsi
-    state: designated_marksman
-  jobName: job-name-designated-marksman
-
 - type: jobIcon
   locationPreference: Right
   parent: JobIcon
@@ -149,16 +81,6 @@
   locationPreference: Right
   parent: JobIcon
   priority: 9
-  id: JobIconHeavy
-  icon:
-    sprite: /Textures/Interface/Misc/civ_hud_squads.rsi
-    state: inf_heavy
-  jobName: job-name-infantry-heavy
-
-- type: jobIcon
-  locationPreference: Right
-  parent: JobIcon
-  priority: 9
   id: JobIconSpear
   icon:
     sprite: /Textures/Interface/Misc/civ_hud_squads.rsi
@@ -202,31 +124,4 @@
   icon:
     sprite: /Textures/Interface/Misc/civ_hud_squads.rsi
     state: squad_3
-  jobName: job-name-infantry-ranged
-- type: jobIcon
-  locationPreference: Right
-  parent: JobIcon
-  priority: 1
-  id: JobIconSquad4
-  icon:
-    sprite: /Textures/Interface/Misc/civ_hud_squads.rsi
-    state: squad_4
-  jobName: job-name-infantry-ranged
-- type: jobIcon
-  locationPreference: Right
-  parent: JobIcon
-  priority: 1
-  id: JobIconSquad5
-  icon:
-    sprite: /Textures/Interface/Misc/civ_hud_squads.rsi
-    state: squad_5
-  jobName: job-name-infantry-ranged
-- type: jobIcon
-  locationPreference: Right
-  parent: JobIcon
-  priority: 1
-  id: JobIconSquad6
-  icon:
-    sprite: /Textures/Interface/Misc/civ_hud_squads.rsi
-    state: squad_6
   jobName: job-name-infantry-ranged

@@ -242,7 +242,6 @@
   - type: AccessReader
     access: [ [ "Medical" ] ]
 
-
 # Chemical
 - type: entity
   id: LockerChemistry

@@ -939,7 +939,6 @@
   - type: Label
     currentLabel: holopad-centcomm-evac
 
-
 # Map Specific
 # For holopads that only fit specific maps. For example: Bagel has Clown, Mime and Musician merged into one.
 - type: entity

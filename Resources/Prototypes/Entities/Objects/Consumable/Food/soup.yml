@@ -811,7 +811,6 @@
     tags:
     - ChiliBowl
 
-
 - type: entity
   name: cold chili
   parent: FoodBowlBase

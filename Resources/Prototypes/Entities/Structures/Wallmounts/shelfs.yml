@@ -458,8 +458,6 @@
     graph: Shelf
     node: ShelfChemistry
 
-
-
 # Access presets
 # Try to keep alphabetical sorting if adding more
 
@@ -470,4 +468,3 @@
   components:
   - type: AccessReader
     access: [["Chemistry"]]
-

@@ -12,7 +12,6 @@
       event:
         !type:ToggleGhostVisibilityToAllEvent # TODO: Add Whitelist/Blacklist and Component support to EntitySpawnLists (to avoid making huge hardcoded lists like below).
 
-
 - type: entity
   id: ActionSummonGuns
   name: Summon Guns

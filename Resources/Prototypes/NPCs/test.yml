@@ -10,7 +10,6 @@
           operator: !type:MoveToOperator
             pathfindInPlanning: false
 
-
 - type: entity
   id: MobPathfindDummy
   name: pathfind dummy
